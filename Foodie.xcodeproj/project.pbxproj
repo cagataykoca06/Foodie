@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		936F95892EF596AA0059616B /* FoodieApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95882EF596AA0059616B /* FoodieApp.swift */; };
+		936F958B2EF596C70059616B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F958A2EF596C70059616B /* ContentView.swift */; };
+		936F958D2EF596E20059616B /* DependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F958C2EF596E20059616B /* DependencyContainer.swift */; };
+		936F95922EF596FE0059616B /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95902EF596FE0059616B /* Recipe.swift */; };
+		936F95932EF596FE0059616B /* Culture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F958E2EF596FE0059616B /* Culture.swift */; };
+		936F95942EF596FE0059616B /* Ingredient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F958F2EF596FE0059616B /* Ingredient.swift */; };
+		936F95952EF596FE0059616B /* RecipeStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95912EF596FE0059616B /* RecipeStep.swift */; };
+		936F95972EF5971F0059616B /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95962EF5971F0059616B /* CoreDataStack.swift */; };
+		936F959A2EF597450059616B /* FoodieDataModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 936F95982EF597450059616B /* FoodieDataModel.xcdatamodeld */; };
+		936F95A72EF597850059616B /* FridgeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95A42EF597850059616B /* FridgeRepository.swift */; };
+		936F95A82EF597850059616B /* CultureRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95A32EF597850059616B /* CultureRepository.swift */; };
+		936F95A92EF597850059616B /* RecipeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95A52EF597850059616B /* RecipeRepository.swift */; };
+		936F95AA2EF597850059616B /* SavedRecipeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95A62EF597850059616B /* SavedRecipeRepository.swift */; };
+		936F95AC2EF597930059616B /* SampleDataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95AB2EF597930059616B /* SampleDataLoader.swift */; };
+		936F95B12EF597A90059616B /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95AD2EF597A90059616B /* ExploreViewModel.swift */; };
+		936F95B22EF597A90059616B /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95AF2EF597A90059616B /* ExploreView.swift */; };
+		936F95B72EF597BA0059616B /* CultureRecipesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95B32EF597BA0059616B /* CultureRecipesViewModel.swift */; };
+		936F95B82EF597BA0059616B /* CultureRecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95B52EF597BA0059616B /* CultureRecipesView.swift */; };
+		936F95BD2EF597CA0059616B /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95BB2EF597CA0059616B /* RecipeDetailView.swift */; };
+		936F95BE2EF597CA0059616B /* RecipeDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95B92EF597CA0059616B /* RecipeDetailViewModel.swift */; };
+		936F95C32EF597D80059616B /* CookingModeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95BF2EF597D80059616B /* CookingModeViewModel.swift */; };
+		936F95C42EF597D80059616B /* CookingModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95C12EF597D80059616B /* CookingModeView.swift */; };
+		936F95C92EF597E80059616B /* FridgeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95C52EF597E80059616B /* FridgeViewModel.swift */; };
+		936F95CA2EF597E80059616B /* FridgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95C72EF597E80059616B /* FridgeView.swift */; };
+		936F95CF2EF597F90059616B /* SavedRecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95CD2EF597F90059616B /* SavedRecipesView.swift */; };
+		936F95D02EF597F90059616B /* SavedRecipesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95CB2EF597F90059616B /* SavedRecipesViewModel.swift */; };
+		936F95D32EF598090059616B /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95D12EF598090059616B /* ProfileView.swift */; };
+		936F95D42EF5980A0059616B /* StartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95D52EF5980A0059616B /* StartView.swift */; };
+		936F95D62EF5980B0059616B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95D72EF5980B0059616B /* Theme.swift */; };
+		936F95D82EF5980C0059616B /* LocalNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936F95D92EF5980C0059616B /* LocalNotificationService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		936F95612EF5950A0059616B /* Foodie.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Foodie.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		936F95882EF596AA0059616B /* FoodieApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodieApp.swift; sourceTree = "<group>"; };
+		936F958A2EF596C70059616B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		936F958C2EF596E20059616B /* DependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyContainer.swift; sourceTree = "<group>"; };
+		936F958E2EF596FE0059616B /* Culture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Culture.swift; sourceTree = "<group>"; };
+		936F958F2EF596FE0059616B /* Ingredient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ingredient.swift; sourceTree = "<group>"; };
+		936F95902EF596FE0059616B /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		936F95912EF596FE0059616B /* RecipeStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStep.swift; sourceTree = "<group>"; };
+		936F95962EF5971F0059616B /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		936F95992EF597450059616B /* FoodieDataModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FoodieDataModel.xcdatamodel; sourceTree = "<group>"; };
+		936F959B2EF597520059616B /* FridgeItem+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FridgeItem+CoreDataClass.swift"; sourceTree = "<group>"; };
+		936F959C2EF597520059616B /* FridgeItem+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FridgeItem+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		936F959D2EF597520059616B /* SavedRecipe+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SavedRecipe+CoreDataClass.swift"; sourceTree = "<group>"; };
+		936F959E2EF597520059616B /* SavedRecipe+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SavedRecipe+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		936F95A32EF597850059616B /* CultureRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CultureRepository.swift; sourceTree = "<group>"; };
+		936F95A42EF597850059616B /* FridgeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeRepository.swift; sourceTree = "<group>"; };
+		936F95A52EF597850059616B /* RecipeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeRepository.swift; sourceTree = "<group>"; };
+		936F95A62EF597850059616B /* SavedRecipeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedRecipeRepository.swift; sourceTree = "<group>"; };
+		936F95AB2EF597930059616B /* SampleDataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataLoader.swift; sourceTree = "<group>"; };
+		936F95AD2EF597A90059616B /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreViewModel.swift; sourceTree = "<group>"; };
+		936F95AF2EF597A90059616B /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		936F95B32EF597BA0059616B /* CultureRecipesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CultureRecipesViewModel.swift; sourceTree = "<group>"; };
+		936F95B52EF597BA0059616B /* CultureRecipesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CultureRecipesView.swift; sourceTree = "<group>"; };
+		936F95B92EF597CA0059616B /* RecipeDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailViewModel.swift; sourceTree = "<group>"; };
+		936F95BB2EF597CA0059616B /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		936F95BF2EF597D80059616B /* CookingModeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingModeViewModel.swift; sourceTree = "<group>"; };
+		936F95C12EF597D80059616B /* CookingModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookingModeView.swift; sourceTree = "<group>"; };
+		936F95C52EF597E80059616B /* FridgeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeViewModel.swift; sourceTree = "<group>"; };
+		936F95C72EF597E80059616B /* FridgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeView.swift; sourceTree = "<group>"; };
+		936F95CB2EF597F90059616B /* SavedRecipesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedRecipesViewModel.swift; sourceTree = "<group>"; };
+		936F95CD2EF597F90059616B /* SavedRecipesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedRecipesView.swift; sourceTree = "<group>"; };
+		936F95D12EF598090059616B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		936F95D52EF5980A0059616B /* StartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartView.swift; sourceTree = "<group>"; };
+		936F95D72EF5980B0059616B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		936F95D92EF5980C0059616B /* LocalNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalNotificationService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		936F955E2EF5950A0059616B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		936F95582EF5950A0059616B = {
+			isa = PBXGroup;
+			children = (
+				936F95742EF595400059616B /* FoodieApp */,
+				936F95622EF5950A0059616B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		936F95622EF5950A0059616B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				936F95612EF5950A0059616B /* Foodie.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		936F95742EF595400059616B /* FoodieApp */ = {
+			isa = PBXGroup;
+			children = (
+				936F95752EF5955A0059616B /* Core */,
+				936F95762EF595780059616B /* Domain */,
+				936F95772EF5958C0059616B /* Data */,
+				936F957C2EF595D70059616B /* Features */,
+				936F95882EF596AA0059616B /* FoodieApp.swift */,
+				936F958A2EF596C70059616B /* ContentView.swift */,
+			);
+			path = FoodieApp;
+			sourceTree = "<group>";
+		};
+		936F95752EF5955A0059616B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				936F957E2EF595F20059616B /* Extensions */,
+				936F957D2EF595EB0059616B /* DI */,
+				936F95D72EF5980B0059616B /* Theme.swift */,
+				936F95D92EF5980C0059616B /* LocalNotificationService.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		936F95762EF595780059616B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				936F957F2EF596020059616B /* Models */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		936F95772EF5958C0059616B /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				936F957B2EF595CA0059616B /* SampleData */,
+				936F957A2EF595BF0059616B /* Persistence */,
+				936F95782EF5959C0059616B /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		936F95782EF5959C0059616B /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				936F95A32EF597850059616B /* CultureRepository.swift */,
+				936F95A42EF597850059616B /* FridgeRepository.swift */,
+				936F95A52EF597850059616B /* RecipeRepository.swift */,
+				936F95A62EF597850059616B /* SavedRecipeRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		936F957A2EF595BF0059616B /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				936F95802EF596180059616B /* Entities */,
+				936F95962EF5971F0059616B /* CoreDataStack.swift */,
+				936F95982EF597450059616B /* FoodieDataModel.xcdatamodeld */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		936F957B2EF595CA0059616B /* SampleData */ = {
+			isa = PBXGroup;
+			children = (
+				936F95AB2EF597930059616B /* SampleDataLoader.swift */,
+			);
+			path = SampleData;
+			sourceTree = "<group>";
+		};
+		936F957C2EF595D70059616B /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				936F95882EF5980C0059616B /* Start */,
+				936F95872EF596830059616B /* Profile */,
+				936F95862EF5967B0059616B /* Saved */,
+				936F95852EF596740059616B /* Fridge */,
+				936F95842EF596520059616B /* CookingMode */,
+				936F95832EF596430059616B /* RecipeDetail */,
+				936F95822EF596310059616B /* CultureRecipes */,
+				936F95812EF596270059616B /* Explore */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		936F957D2EF595EB0059616B /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				936F958C2EF596E20059616B /* DependencyContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		936F957E2EF595F20059616B /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		936F95882EF5980C0059616B /* Start */ = {
+			isa = PBXGroup;
+			children = (
+				936F95892EF5980D0059616B /* Views */,
+			);
+			path = Start;
+			sourceTree = "<group>";
+		};
+		936F95892EF5980D0059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95D52EF5980A0059616B /* StartView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F957F2EF596020059616B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				936F958E2EF596FE0059616B /* Culture.swift */,
+				936F958F2EF596FE0059616B /* Ingredient.swift */,
+				936F95902EF596FE0059616B /* Recipe.swift */,
+				936F95912EF596FE0059616B /* RecipeStep.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		936F95802EF596180059616B /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				936F959B2EF597520059616B /* FridgeItem+CoreDataClass.swift */,
+				936F959C2EF597520059616B /* FridgeItem+CoreDataProperties.swift */,
+				936F959D2EF597520059616B /* SavedRecipe+CoreDataClass.swift */,
+				936F959E2EF597520059616B /* SavedRecipe+CoreDataProperties.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		936F95812EF596270059616B /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				936F95AE2EF597A90059616B /* ViewModels */,
+				936F95B02EF597A90059616B /* Views */,
+			);
+			path = Explore;
+			sourceTree = "<group>";
+		};
+		936F95822EF596310059616B /* CultureRecipes */ = {
+			isa = PBXGroup;
+			children = (
+				936F95B42EF597BA0059616B /* ViewModels */,
+				936F95B62EF597BA0059616B /* Views */,
+			);
+			path = CultureRecipes;
+			sourceTree = "<group>";
+		};
+		936F95832EF596430059616B /* RecipeDetail */ = {
+			isa = PBXGroup;
+			children = (
+				936F95BA2EF597CA0059616B /* ViewModels */,
+				936F95BC2EF597CA0059616B /* Views */,
+			);
+			path = RecipeDetail;
+			sourceTree = "<group>";
+		};
+		936F95842EF596520059616B /* CookingMode */ = {
+			isa = PBXGroup;
+			children = (
+				936F95C02EF597D80059616B /* ViewModels */,
+				936F95C22EF597D80059616B /* Views */,
+			);
+			path = CookingMode;
+			sourceTree = "<group>";
+		};
+		936F95852EF596740059616B /* Fridge */ = {
+			isa = PBXGroup;
+			children = (
+				936F95C62EF597E80059616B /* ViewModels */,
+				936F95C82EF597E80059616B /* Views */,
+			);
+			path = Fridge;
+			sourceTree = "<group>";
+		};
+		936F95862EF5967B0059616B /* Saved */ = {
+			isa = PBXGroup;
+			children = (
+				936F95CC2EF597F90059616B /* ViewModels */,
+				936F95CE2EF597F90059616B /* Views */,
+			);
+			path = Saved;
+			sourceTree = "<group>";
+		};
+		936F95872EF596830059616B /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				936F95D22EF598090059616B /* Views */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		936F95AE2EF597A90059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95AD2EF597A90059616B /* ExploreViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95B02EF597A90059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95AF2EF597A90059616B /* ExploreView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95B42EF597BA0059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95B32EF597BA0059616B /* CultureRecipesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95B62EF597BA0059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95B52EF597BA0059616B /* CultureRecipesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95BA2EF597CA0059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95B92EF597CA0059616B /* RecipeDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95BC2EF597CA0059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95BB2EF597CA0059616B /* RecipeDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95C02EF597D80059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95BF2EF597D80059616B /* CookingModeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95C22EF597D80059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95C12EF597D80059616B /* CookingModeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95C62EF597E80059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95C52EF597E80059616B /* FridgeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95C82EF597E80059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95C72EF597E80059616B /* FridgeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95CC2EF597F90059616B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				936F95CB2EF597F90059616B /* SavedRecipesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		936F95CE2EF597F90059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95CD2EF597F90059616B /* SavedRecipesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		936F95D22EF598090059616B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				936F95D12EF598090059616B /* ProfileView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		936F95602EF5950A0059616B /* Foodie */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 936F95712EF5950A0059616B /* Build configuration list for PBXNativeTarget "Foodie" */;
+			buildPhases = (
+				936F955D2EF5950A0059616B /* Sources */,
+				936F955E2EF5950A0059616B /* Frameworks */,
+				936F955F2EF5950A0059616B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Foodie;
+			packageProductDependencies = (
+			);
+			productName = Foodie;
+			productReference = 936F95612EF5950A0059616B /* Foodie.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		936F95592EF5950A0059616B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					936F95602EF5950A0059616B = {
+						CreatedOnToolsVersion = 26.1.1;
+						LastSwiftMigration = 2610;
+					};
+				};
+			};
+			buildConfigurationList = 936F955C2EF5950A0059616B /* Build configuration list for PBXProject "Foodie" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 936F95582EF5950A0059616B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 936F95622EF5950A0059616B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				936F95602EF5950A0059616B /* Foodie */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		936F955F2EF5950A0059616B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		936F955D2EF5950A0059616B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				936F958B2EF596C70059616B /* ContentView.swift in Sources */,
+				936F95B12EF597A90059616B /* ExploreViewModel.swift in Sources */,
+				936F95C32EF597D80059616B /* CookingModeViewModel.swift in Sources */,
+				936F95C42EF597D80059616B /* CookingModeView.swift in Sources */,
+				936F95B22EF597A90059616B /* ExploreView.swift in Sources */,
+				936F958D2EF596E20059616B /* DependencyContainer.swift in Sources */,
+				936F95AC2EF597930059616B /* SampleDataLoader.swift in Sources */,
+				936F95922EF596FE0059616B /* Recipe.swift in Sources */,
+				936F95B72EF597BA0059616B /* CultureRecipesViewModel.swift in Sources */,
+				936F95B82EF597BA0059616B /* CultureRecipesView.swift in Sources */,
+				936F95932EF596FE0059616B /* Culture.swift in Sources */,
+				936F95A72EF597850059616B /* FridgeRepository.swift in Sources */,
+				936F95BD2EF597CA0059616B /* RecipeDetailView.swift in Sources */,
+				936F95BE2EF597CA0059616B /* RecipeDetailViewModel.swift in Sources */,
+				936F95D32EF598090059616B /* ProfileView.swift in Sources */,
+				936F95D42EF5980A0059616B /* StartView.swift in Sources */,
+				936F95CF2EF597F90059616B /* SavedRecipesView.swift in Sources */,
+				936F95D62EF5980B0059616B /* Theme.swift in Sources */,
+				936F95D02EF597F90059616B /* SavedRecipesViewModel.swift in Sources */,
+				936F95A82EF597850059616B /* CultureRepository.swift in Sources */,
+				936F95A92EF597850059616B /* RecipeRepository.swift in Sources */,
+				936F95AA2EF597850059616B /* SavedRecipeRepository.swift in Sources */,
+				936F95942EF596FE0059616B /* Ingredient.swift in Sources */,
+				936F959A2EF597450059616B /* FoodieDataModel.xcdatamodeld in Sources */,
+				936F95952EF596FE0059616B /* RecipeStep.swift in Sources */,
+				936F95C92EF597E80059616B /* FridgeViewModel.swift in Sources */,
+				936F95CA2EF597E80059616B /* FridgeView.swift in Sources */,
+				936F95892EF596AA0059616B /* FoodieApp.swift in Sources */,
+				936F95972EF5971F0059616B /* CoreDataStack.swift in Sources */,
+				936F95D82EF5980C0059616B /* LocalNotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		936F956F2EF5950A0059616B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Z76CRBH4ZV;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		936F95702EF5950A0059616B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Z76CRBH4ZV;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		936F95722EF5950A0059616B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z76CRBH4ZV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Foodie;
+				INFOPLIST_KEY_CFBundleName = "$(PRODUCT_NAME)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cagataydev.Foodie;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		936F95732EF5950A0059616B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z76CRBH4ZV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Foodie;
+				INFOPLIST_KEY_CFBundleName = "$(PRODUCT_NAME)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cagataydev.Foodie;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		936F955C2EF5950A0059616B /* Build configuration list for PBXProject "Foodie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				936F956F2EF5950A0059616B /* Debug */,
+				936F95702EF5950A0059616B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		936F95712EF5950A0059616B /* Build configuration list for PBXNativeTarget "Foodie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				936F95722EF5950A0059616B /* Debug */,
+				936F95732EF5950A0059616B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		936F95982EF597450059616B /* FoodieDataModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				936F95992EF597450059616B /* FoodieDataModel.xcdatamodel */,
+			);
+			currentVersion = 936F95992EF597450059616B /* FoodieDataModel.xcdatamodel */;
+			path = FoodieDataModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 936F95592EF5950A0059616B /* Project object */;
+}
